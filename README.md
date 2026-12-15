@@ -1,4 +1,3 @@
-# sequential-hypothesis-testing
 # Applied Hypothesis Testing, Power Analysis & Wald's SPRT
 
 An end-to-end statistical inference and A/B testing study evaluating whether an educational hint intervention improves subsequent problem-solving accuracy, using empirical baselines from the **ASSISTments 2009** dataset.
